@@ -21,14 +21,16 @@ function Form({ addOrUpdateItem, itemToEdit }) {
   };
 
   return (
-    <form onSubmit={handleSubmit}>
+    <form className="form" onSubmit={handleSubmit}>
       <input
+        className="input"
         type="text"
         value={inputValue}
         onChange={(e) => setInputValue(e.target.value)}
       />
-      <button type="submit">
-        {itemToEdit ? 'Actualizar' : 'Agregar'}
+
+      <button className="add-btn" type="submit">
+      {itemToEdit ? 'Actualizar' : 'Agregar'}
       </button>
     </form>
   );

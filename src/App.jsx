@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import Form from './components/Form';
 import List from './components/List';
 import Item from './components/Item';
-import './index.css';
+import './App.css';
 
 function App() {
   const [items, setItems] = useState([]);
@@ -42,8 +42,8 @@ function App() {
   };
 
   return (
-    <div className="App">
-      <h1>CRUD con LocalStorage</h1>
+    <div className="App container">
+      <h1 className="title">CRUD con LocalStorage</h1>
 
       <Form
         addOrUpdateItem={addOrUpdateItem}
