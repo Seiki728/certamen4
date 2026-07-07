@@ -1,11 +1,22 @@
 import React from 'react';
 
-function Item({ item, deleteItem, editItem }) {
+function Item({ item, deleteItem, editItem, toggleCompleted }) {
 return (
   <li className="item">
-    <span>{item.value}</span>
+
+    <span className={item.completed ? "completed" : ""}>
+      {item.value}
+    </span>
 
     <div className="actions">
+
+      <button
+        className="complete-btn"
+        onClick={() => toggleCompleted(item.id)}
+      >
+        ✓
+      </button>
+
       <button
         className="edit-btn"
         onClick={() => editItem(item)}
@@ -19,7 +30,9 @@ return (
       >
         Eliminar
       </button>
+
     </div>
+
   </li>
 );
 }

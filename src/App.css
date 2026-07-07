@@ -35,6 +35,11 @@ body {
   font-size: 2.8rem;
 }
 
+.counter{
+    color:white;
+    margin-bottom:20px;
+    font-weight:bold;
+}
 
 .form {
   display: flex;
@@ -119,4 +124,36 @@ body {
 
 .delete-btn:hover {
   background: #c82333;
+}
+
+.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.complete-btn {
+  background: #ffc107;
+  border: none;
+  padding: 7px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.complete-btn:hover {
+  background: #e0a800;
+}
+
+.delete-all-btn {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  background: #343a40;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.delete-all-btn:hover {
+  background: #23272b;
 }
